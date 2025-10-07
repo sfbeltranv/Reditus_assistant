@@ -1,4 +1,4 @@
-from src.assistant.core import Assistant
+from src.assistant import Assistant
 
 def test_take_note():
     bot = Assistant()

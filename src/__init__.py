@@ -1,7 +1,7 @@
-from assistant.core import Assistant
+from src.assistant import Assistant
 
 def main():
-    bot = Assistant(name="Ava")
+    bot = Assistant(name="Reditus")
     bot.listen()
 
 if __name__ == "__main__":

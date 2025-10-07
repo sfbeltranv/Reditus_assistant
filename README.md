@@ -15,7 +15,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 
 # 3️⃣ Run your assistant
-python -m src.main
+python -m src.assistant
 
 # 4️⃣ Run all tests
 pytest
